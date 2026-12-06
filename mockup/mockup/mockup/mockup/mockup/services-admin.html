@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bella Vista Salon - Services Administration</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+
+<header class="container">
+    <nav>
+        <ul>
+            <li><strong>Bella Vista Salon - Staff</strong></li>
+        </ul>
+        <ul>
+            <li><a href="calendar.html">Staff Calendar</a></li>
+            <li><a href="services-admin.html">Services Admin</a></li>
+            <li><a href="services.html">Customer View</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h1>Manage Salon Services</h1>
+
+    <p>
+        This is a static HTML mockup.
+        Changes made on this page are not saved.
+    </p>
+
+    <h2>Add New Service</h2>
+
+    <form action="#" method="get">
+
+        <label for="name">Service Name</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter service name" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description"
+                  placeholder="Describe the salon service"></textarea>
+
+        <label for="price">Price ($)</label>
+        <input type="number" id="price" name="price"
+               min="0" step="0.01" placeholder="Enter price" required>
+
+        <label for="duration">Duration (minutes)</label>
+        <input type="number" id="duration" name="duration"
+               min="1" placeholder="Enter duration" required>
+
+        <button type="submit">Add Service</button>
+
+    </form>
+
+    <h2>Current Salon Services</h2>
+
+    <figure>
+        <table>
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Price</th>
+                    <th>Duration</th>
+                    <th>Availability</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Women's Haircut</td>
+                    <td>$45.00</td>
+                    <td>45 minutes</td>
+                    <td>Available</td>
+                    <td><button class="secondary">Edit</button></td>
+                </tr>
+
+                <tr>
+                    <td>Men's Haircut</td>
+                    <td>$30.00</td>
+                    <td>30 minutes</td>
+                    <td>Available</td>
+                    <td><button class="secondary">Edit</button></td>
+                </tr>
+
+                <tr>
+                    <td>Hair Coloring</td>
+                    <td>$85.00</td>
+                    <td>90 minutes</td>
+                    <td>Available</td>
+                    <td><button class="secondary">Edit</button></td>
+                </tr>
+
+                <tr>
+                    <td>Manicure</td>
+                    <td>$25.00</td>
+                    <td>30 minutes</td>
+                    <td>Available</td>
+                    <td><button class="secondary">Edit</button></td>
+                </tr>
+
+                <tr>
+                    <td>Facial Treatment</td>
+                    <td>$60.00</td>
+                    <td>60 minutes</td>
+                    <td>Available</td>
+                    <td><button class="secondary">Edit</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </figure>
+
+</main>
+
+<footer class="container">
+    <p>Bella Vista Salon | Service Administration</p>
+</footer>
+
+</body>
+</html>
