@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bella Vista Salon - Book Appointment</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+
+<header class="container">
+    <nav>
+        <ul>
+            <li><strong>Bella Vista Salon</strong></li>
+        </ul>
+        <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="appointments.html">My appointments</a></li>
+            <li><a href="calendar.html">Staff login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>Choose Your Appointment</h1>
+    <p>Select your service, preferred date, and available time.</p>
+
+    <form action="confirmation.html" method="get">
+
+        <label for="service">Select Service</label>
+        <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option>Women's Haircut - $45</option>
+            <option>Men's Haircut - $30</option>
+            <option>Hair Coloring - $85</option>
+            <option>Manicure - $25</option>
+            <option>Facial Treatment - $60</option>
+        </select>
+
+        <label for="date">Appointment Date</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Available Time</label>
+        <select id="time" name="time" required>
+            <option value="">Choose a time</option>
+            <option>09:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>01:00 PM</option>
+            <option>02:00 PM</option>
+            <option>03:00 PM</option>
+        </select>
+
+        <label for="name">Customer Name</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+
+        <button type="submit">Continue to Review</button>
+        <a href="services.html" role="button" class="secondary">
+            Back to Services
+        </a>
+
+    </form>
+</main>
+
+<footer class="container">
+    <p>Bella Vista Salon | Professional Beauty Services</p>
+</footer>
+
+</body>
+</html>
+
