@@ -1,0 +1,44 @@
+
+{% extends "base.html" %}
+
+{% block title %}Book an Appointment - Bella Vista Salon{% endblock %}
+
+{% block content %}
+
+<h1>Book Your Appointment</h1>
+
+<p>We look forward to making you feel beautiful!</p>
+
+<form>
+
+    <label for="customer">Full Name</label>
+    <input type="text" id="customer" name="customer"
+           placeholder="Enter your full name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email"
+           placeholder="Enter your email" required>
+
+    <label for="service">Choose a Service</label>
+    <select id="service" name="service">
+        {% for service in services %}
+        <option value="{{ service.id }}">
+            {{ service.name }}
+        </option>
+        {% endfor %}
+    </select>
+
+    <label for="date">Appointment Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="time">Appointment Time</label>
+    <input type="time" id="time" name="time" required>
+
+    <button type="button">Submit Appointment</button>
+
+</form>
+
+<p>Note: This is a demonstration form. Appointments are not saved yet.</p>
+
+{% endblock %}
+

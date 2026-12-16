@@ -1,0 +1,28 @@
+
+{% extends "base.html" %}
+
+{% block title %}Staff Calendar - Bella Vista Salon{% endblock %}
+
+{% block content %}
+
+<h1>Bella Vista Salon Staff Calendar</h1>
+
+<p>View upcoming salon appointments.</p>
+
+{% for appointment in appointments %}
+
+<article>
+    <h3>{{ appointment.customer }}</h3>
+
+    <p>Service: {{ appointment.service }}</p>
+
+    <p>Date: {{ appointment.date }}</p>
+
+    <p>Time: {{ appointment.time }}</p>
+
+    <p>Stylist: {{ appointment.stylist }}</p>
+</article>
+
+{% endfor %}
+
+{% endblock %}

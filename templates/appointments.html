@@ -1,0 +1,27 @@
+
+{% extends "base.html" %}
+
+{% block title %}My Appointments - Bella Vista Salon{% endblock %}
+
+{% block content %}
+
+<h1>My Appointment History</h1>
+
+<p>View your previous salon appointments.</p>
+
+{% for appointment in appointments %}
+
+<article>
+    <h3>{{ appointment.customer }}</h3>
+
+    <p>Service: {{ appointment.service }}</p>
+
+    <p>Date: {{ appointment.date }}</p>
+
+    <p>Status: {{ appointment.status }}</p>
+</article>
+
+{% endfor %}
+
+{% endblock %}
+

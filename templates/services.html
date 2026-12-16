@@ -1,0 +1,41 @@
+
+{% extends "base.html" %}
+
+{% block title %}Our Services - Bella Vista Salon{% endblock %}
+
+{% block content %}
+
+<h1>Our Salon Services</h1>
+
+<p>Discover our professional beauty and hair services.</p>
+
+{% if services %}
+{% for service in services %}
+
+
+<article>
+    <h3>{{ service.name }}</h3>
+
+    <p>Category: {{ service.category }}</p>
+
+    <p>
+        Price: ${{ "%.2f"|format(service.price_cents / 100) }}
+    </p>
+
+    <a href="{{ url_for('service_detail', service_id=service.id) }}">
+        View Service Details
+    </a>
+</article>
+
+{% endfor %}
+{% else %}
+<p>No salon services are currently available.</p>
+{% endif %}
+
+
+<a href="{{ url_for('book') }}" role="button">
+    Book an Appointment
+</a>
+
+{% endblock %}
+
